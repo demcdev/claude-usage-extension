@@ -36,8 +36,8 @@ Extensión de Chrome que muestra el porcentaje de uso de tu sesión de Claude.ai
 ## 📌 Notas importantes
 
 - La extensión **solo funciona mientras estás en claude.ai**
-- El dato viene de la misma barra de progreso que ves en `claude.ai/settings/billing`
-- Si el porcentaje muestra `--`, ve a `claude.ai/settings/billing` una vez para que se inicialice
+- El dato viene de la misma barra de progreso que ves en `claude.ai/settings/usage`
+- Si el porcentaje muestra `--`, ve a `claude.ai/settings/usage` una vez para que se inicialice
 - Anthropic no expone una API pública para este dato; la extensión lo lee del DOM
 
 ---
